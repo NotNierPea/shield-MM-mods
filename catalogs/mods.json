@@ -63,24 +63,6 @@
 			"link": "https://github.com/NotNierPea/shield-MM-mods/releases/download/release/abdom.zip"
 		},
 		{
-			"folder": "Synergy",
-			"title": "Synergy Mod Menu",
-			"modes": [ "mp", "zm" ],
-			"author": "SyndiShanX",
-			"icon": "mod_manager_synergy",
-			"desc": "Mod Menu made for zombies and multiplayer.",
-			"link": "https://syndishanx.github.io/Synergy-GSC-Menu/BO4/Synergy.zip"
-		},
-		{
-			"folder": "Gun_Game",
-			"title": "Gun Game",
-			"modes": [ "zm" ],
-			"author": "SyndiShanX",
-			"icon": "ui_menu_ftue_zm_tutorial_mode",
-			"desc": "Gun Game mod for zombies.",
-			"link": "https://syndishanx.github.io/Synergy-GSC-Menu/BO4/Gun_Game.zip"
-		},
-		{
 			"folder": "TimersMod",
 			"title": "Round Timer",
 			"modes": [ "zm" ],
