@@ -1,0 +1,7 @@
+{
+	"format": 1,
+	"catalogs": [
+		"https://raw.githubusercontent.com/NotNierPea/shield-MM-mods/main/catalogs/maps.json",
+		"https://raw.githubusercontent.com/NotNierPea/shield-MM-mods/main/catalogs/mods.json"
+	]
+}
